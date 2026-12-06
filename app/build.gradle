@@ -5,7 +5,7 @@ android {
         applicationId "systems.sieber.fsclock"
         minSdkVersion 17
         targetSdkVersion 37
-        compileSdk 36
+        compileSdk 37
         versionCode 43
         versionName "2.3"
         testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'
