@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">الساعة</string>
+    <string name="app_name_long">ساعة بملء الشاشة</string>
+    <string name="version">الإصدار</string>
+    <string name="analog_clock">ساعة تناظرية</string>
+    <string name="show_seconds_hand">إظهار عقرب الثواني (عطّله لتوفير الطاقة)</string>
+    <string name="use_smooth_hands">استخدام عقارب سلسة الحركة (عطّله لتوفير الطاقة)</string>
+    <string name="digital_clock">ساعة رقمية</string>
+    <string name="show_seconds">إظهار الثواني</string>
+    <string name="format_24hrs">استخدام نظام 24 ساعة</string>
+    <string name="events">الأحداث</string>
+    <string name="events_define_description">حدّد تذكيرات متكررة ومطالبات صوتية ونغمات إشعارات.</string>
+    <string name="apply">تطبيق</string>
+    <string name="save">حفظ</string>
+    <string name="display_event">إظهار على الشاشة</string>
+    <string name="play_alarm">تشغيل صوت المنبّه</string>
+    <string name="read_text">نطق النص</string>
+    <string name="title">العنوان</string>
+    <string name="remove">إزالة</string>
+    <string name="show_analog_clock">إظهار الساعة التناظرية</string>
+    <string name="show_digital_clock">إظهار الساعة الرقمية</string>
+    <string name="show_date">إظهار التاريخ</string>
+    <string name="new_event">حدث جديد</string>
+    <string name="unlock_settings">فتح الإعدادات</string>
+    <string name="unlock_settings_all">فتح الإعدادات (لجميع أجهزتك)</string>
+    <string name="unlock_settings_consumable">فتح الإعدادات (لهذا الجهاز فقط)</string>
+    <string name="other_devices_unlock_delay_note">يرجى العلم أن Google Play قد يستغرق حتى 24 ساعة لتصبح عملية الشراء متاحة على الأجهزة الأخرى.</string>
+    <string name="ok">حسنًا</string>
+    <string name="activation_failed">فشل التفعيل</string>
+    <string name="invalid_code">الرمز غير صالح</string>
+    <string name="red">أحمر</string>
+    <string name="green">أخضر</string>
+    <string name="blue">أزرق</string>
+    <string name="review_app_title">هل يعجبك هذا التطبيق؟ يرجى كتابة تقييم.</string>
+    <string name="review_now">قيّم الآن في Play Store</string>
+    <string name="purchase_support_note">بفتح الإعدادات عبر عملية الشراء الواحدة داخل التطبيق، تحصل أيضًا على أوجه وعقارب ساعة جديدة وتدعم استمرار تطوير هذا التطبيق ♥</string>
+    <string name="background">الخلفية</string>
+    <string name="general">عام</string>
+    <string name="keep_screen_on">إبقاء الشاشة قيد التشغيل</string>
+    <string name="use_own_images">استخدام صور مخصصة</string>
+    <string name="clock_face_color">لون وجه الساعة</string>
+    <string name="hour_hand_color">لون عقرب الساعات</string>
+    <string name="minute_hand_color">لون عقرب الدقائق</string>
+    <string name="seconds_hand_color">لون عقرب الثواني</string>
+    <string name="own_images_note">يجب أن تكون الصور المخصصة مربعة (العرض يساوي الارتفاع) وألا يزيد العرض أو الارتفاع عن 1000 بكسل. يجب أن تكون الخلفية شفافة وأن تكون العقارب في المنتصف وتتجه للأعلى.</string>
+    <string name="use_own_image">استخدام صورة مخصصة</string>
+    <string name="use_own_color_for_seconds_hand">استخدام لون مخصص لعقرب الثواني</string>
+    <string name="use_own_color_for_hour_and_minutes_hand">استخدام لون مخصص لعقربي الساعات والدقائق</string>
+    <string name="use_own_color_for_clock_face">استخدام لون مخصص لوجه الساعة</string>
+    <string name="show_battery_status_when_power_supply_is_not_plugged_in">إظهار حالة البطارية عند التفريغ</string>
+    <string name="show_battery_status_when_power_supply_is_plugged_in">إظهار حالة البطارية عند الشحن</string>
+    <string name="open_settings">فتح الإعدادات</string>
+    <string name="tv_settings_note">تلميح: اضغط زر OK أو MENU لدخول الإعدادات.</string>
+    <string name="more_apps">المزيد من التطبيقات</string>
+    <string name="customer_database_for_android">Customer Database لأندرويد</string>
+    <string name="remote_pointer_for_android">RemotePointer لأندرويد</string>
+    <string name="ballbreak_for_android">BallBreak لأندرويد</string>
+    <string name="video_screensaver_for_android">Video Screensaver لأندرويد</string>
+    <string name="clock_desklet_for_cinnamon">ساعة تناظرية مصغّرة (Desklet) لسطح مكتب Cinnamon</string>
+    <string name="open_source_text">هذا التطبيق مفتوح المصدر. إذا أردت تحسين التطبيق أو ترجماته، يرجى زيارة المستودع على Github.</string>
+    <string name="open_source">شارك في التطوير</string>
+    <string name="allow_system_calendar_access">السماح بالوصول إلى تقويم النظام</string>
+    <string name="access_already_granted">تم منح الوصول بالفعل</string>
+    <string name="access_denied_by_user">لقد رفضت الوصول إلى التقويم سابقًا. يرجى الانتقال إلى إعدادات أندرويد ومنح هذا التطبيق إذن الوصول إلى التقويم يدويًا.</string>
+    <string name="fire_tv_notes">ملاحظة مهمة لأجهزة FireTV: لا يسمح Amazon FireOS رسميًا بتغيير شاشة التوقف الخاصة بالنظام إلى تطبيق خارجي، لكن يمكن تجاوز ذلك باستخدام أدوات المطورين. التفاصيل موضحة في مستودع Github (انظر أدناه). وبدون هذا الحل، يمكن تشغيل الساعة على أجهزة FireTV كأي تطبيق عادي.</string>
+    <string name="no_web_browser_found">لم يتم العثور على متصفح ويب لفتح هذا الرابط</string>
+    <string name="set_as_screensaver_in_android_settings">عيّنها كشاشة توقف في إعدادات أندرويد</string>
+    <string name="screensaver_not_supported">هذا الجهاز لا يدعم شاشات التوقف في أندرويد.</string>
+    <string name="check_internet_conn">يرجى التحقق من اتصالك بالإنترنت والمحاولة مرة أخرى.</string>
+    <string name="play_store_not_avail">متجر Google Play غير متاح</string>
+    <string name="amazon_store_not_avail">متجر Amazon App Store غير متاح</string>
+    <string name="huawei_store_not_avail">Huawei App Gallery غير متاح</string>
+    <string name="could_not_fetch_prices">تعذّر جلب الأسعار الحالية للمشتريات داخل التطبيق.</string>
+    <string name="choose_color">اختر اللون</string>
+    <string name="use_custom_color">استخدام لون مخصص</string>
+    <string name="apply_for_all">تطبيق على الجميع</string>
+    <string name="buy_a_code">شراء رمز</string>
+    <string name="unlock_code">رمز الفتح</string>
+    <string name="classic_design">كلاسيكي</string>
+    <string name="rounded_design">مستدير</string>
+    <string name="elegant_design">أنيق</string>
+    <string name="rustic_design">ريفي</string>
+    <string name="outlined_design">محدَّد الحواف</string>
+    <string name="dot_design">نقاط</string>
+    <string name="number_design">أرقام</string>
+    <string name="square_design">مربع</string>
+    <string name="vinyl_design">فينيل</string>
+    <string name="custom_image">صورة مخصصة</string>
+    <string name="custom_image_stretch">صورة مخصصة (تمديد)</string>
+    <string name="custom_image_zoom">صورة مخصصة (تكبير)</string>
+    <string name="no_image">بدون صورة</string>
+    <string name="force_landscape_view_only_when_started_manually">فرض العرض الأفقي (عند التشغيل اليدوي فقط)</string>
+    <string name="date_format">تنسيق التاريخ</string>
+    <string name="burn_in_prevention">منع الاحتراق (لشاشات OLED؛ يحرّك المحتوى قليلًا)</string>
+    <string name="night_mode_for_dark_rooms">الوضع الليلي (للغرف المظلمة)</string>
+    <string name="show_alarms">إظهار المنبّهات</string>
+    <string name="reset_default">إعادة الضبط الافتراضي</string>
+    <string name="date_format_placeholders_help_title">يمكنك استخدام الرموز التالية (المثال بين قوسين)</string>
+    <string name="date_format_placeholders_help">
+    G - الحقبة (م)\n
+    yyyy أو yy - السنة (2024 أو 24)\n
+    MM أو MMM أو MMMM - الشهر (12 أو Dec أو December)\n
+    ww - الأسبوع في السنة (27)\n
+    W - الأسبوع في الشهر (2)\n
+    DDD - اليوم في السنة (189)\n
+    d أو dd - اليوم في الشهر (1 أو 01)\n
+    F - اليوم من الأسبوع في الشهر (2)\n
+    EEEE أو E - اسم يوم الأسبوع (Monday أو Mon.)\n
+    u - رقم اليوم في الأسبوع (1-7)\n
+    a - علامة AM/PM\n
+    HH - الساعة في اليوم (0-23)\n
+    hh - الساعة بنظام AM/PM (1-12)\n
+    mm - الدقيقة في الساعة\n
+    ss - الثانية في الدقيقة\n
+    zzzz أو z - اسم المنطقة الزمنية (Pacific Standard Time أو PST)\n
+    Z - المنطقة الزمنية بصيغة RFC 822 (-0800)\n
+    XXX أو X - المنطقة الزمنية بصيغة RFC 8601 (-08:00 أو -08)\n\n
+    يمكن إضافة نص مخصص بين علامتي اقتباس مفردتين، مثل \'نصك\'.
+    </string>
+    <string name="high_contrast_text_notes">تنبيه: لقد فعّلت «النص عالي التباين» في إعدادات إمكانية الوصول في نظام أندرويد. سيؤدي ذلك إلى إفساد تصميم الساعة الرقمية. يرجى تعطيل هذا الإعداد للحصول على تجربة استخدام سليمة.</string>
+    <string name="show_until_confirmed">إظهار حتى التأكيد</string>
+    <string name="gregorian_calendar">التقويم الميلادي</string>
+    <string name="hijri_calendar">التقويم الهجري</string>
+    <string name="digital_clock_color">لون الساعة الرقمية</string>
+    <string name="date_color">لون التاريخ</string>
+    <string name="event_color">لون الحدث</string>
+    <string name="start">البداية:</string>
+    <string name="end">النهاية:</string>
+    <string name="allow_notification_access">السماح بالوصول إلى الإشعارات</string>
+    <string name="widget_digital_name">أداة الساعة الرقمية</string>
+    <string name="widget_analog_name">أداة الساعة التناظرية</string>
+    <string name="widget_draw_background">رسم لون الخلفية</string>
+    <string name="widget_allow_exact_updates">السماح بتحديثات دقيقة كل دقيقة</string>
+</resources>
