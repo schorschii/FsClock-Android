@@ -16,6 +16,7 @@ public class FsClockApp extends Application {
         migrateSettings();
         setAppTheme(getAppTheme(getApplicationContext()));
         super.onCreate();
+        WidgetUpdateScheduler.rescheduleAll(this);
     }
 
     public static void setAppTheme(int setting) {

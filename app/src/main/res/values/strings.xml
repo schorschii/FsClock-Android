@@ -145,4 +145,5 @@ Roboto Font Copyright (c) Christian Robertson. Licensed under the Apache License
     <string name="widget_analog_name">Analog Clock Widget</string>
     <string name="widget_draw_background">Draw Background Color</string>
     <string name="widget_allow_exact_updates">Allow precise minute updates</string>
+    <string name="widget_disable_battery_optimization">Battery: allow unrestricted usage so the widget is not delayed</string>
 </resources>

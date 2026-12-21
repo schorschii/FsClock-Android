@@ -132,4 +132,5 @@
     <string name="widget_analog_name">Widget orologio analogico</string>
     <string name="widget_draw_background">Disegna colore di sfondo</string>
     <string name="widget_allow_exact_updates">Consenti aggiornamenti precisi ogni minuto</string>
+    <string name="widget_disable_battery_optimization">Batteria: consenti l\'utilizzo senza restrizioni per non ritardare il widget</string>
 </resources>

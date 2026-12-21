@@ -57,7 +57,7 @@ public class FsClockWidgetAnalogConfigActivity extends AppCompatActivity {
     protected void onResume() {
         super.onResume();
         if(mAppWidgetId == AppWidgetManager.INVALID_APPWIDGET_ID) return;
-        WidgetUpdateScheduler.configurePermissionButton(this);
+        WidgetUpdateScheduler.configurePermissionButtons(this);
         AppWidgetManager manager = AppWidgetManager.getInstance(this);
         int[] ids = manager.getAppWidgetIds(new ComponentName(this, FsClockWidgetAnalogProvider.class));
         if(ids.length > 0) {

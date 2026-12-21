@@ -132,4 +132,5 @@
     <string name="widget_analog_name">Widget de reloj analógico</string>
     <string name="widget_draw_background">Dibujar color de fondo</string>
     <string name="widget_allow_exact_updates">Permitir actualizaciones precisas cada minuto</string>
+    <string name="widget_disable_battery_optimization">Batería: permitir uso sin restricciones para que el widget no se retrase</string>
 </resources>

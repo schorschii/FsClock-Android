@@ -35,6 +35,13 @@
             android:visibility="gone"
             android:text="@string/widget_allow_exact_updates" />
 
+        <Button
+            android:id="@+id/buttonWidgetBattery"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            android:text="@string/widget_disable_battery_optimization" />
+
         <CheckBox
             android:id="@+id/checkBoxDrawBackground"
             android:layout_width="match_parent"

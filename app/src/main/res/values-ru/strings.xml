@@ -132,4 +132,5 @@
     <string name="widget_analog_name">Виджет аналоговых часов</string>
     <string name="widget_draw_background">Рисовать цвет фона</string>
     <string name="widget_allow_exact_updates">Разрешить точное обновление каждую минуту</string>
+    <string name="widget_disable_battery_optimization">Батарея: разрешить неограниченное использование, чтобы виджет не задерживался</string>
 </resources>

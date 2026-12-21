@@ -193,6 +193,9 @@ public class FullscreenActivity extends AppCompatActivity {
         incrementStartedCounter();
         showDialogReview();
 
+        // tapping a widget opens this activity: bring a delayed widget up to date
+        WidgetUpdateScheduler.refreshAll(this);
+
         // show TV keys info
         if(uiModeManager.getCurrentModeType() == Configuration.UI_MODE_TYPE_TELEVISION) {
             int tvHintShown = mSharedPref.getInt("tv-hint-shown", 0);
