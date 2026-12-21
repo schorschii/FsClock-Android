@@ -33,6 +33,8 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:visibility="gone"
+            android:drawablePadding="8dp"
+            app:drawableStartCompat="@drawable/ic_warning_orange_24dp"
             android:text="@string/widget_allow_exact_updates" />
 
         <Button
@@ -40,6 +42,8 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:visibility="gone"
+            android:drawablePadding="8dp"
+            app:drawableStartCompat="@drawable/ic_warning_orange_24dp"
             android:text="@string/widget_disable_battery_optimization" />
 
         <CheckBox
