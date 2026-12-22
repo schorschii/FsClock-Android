@@ -131,4 +131,5 @@
     <string name="widget_analog_name">أداة الساعة التناظرية</string>
     <string name="widget_draw_background">رسم لون الخلفية</string>
     <string name="widget_allow_exact_updates">السماح بتحديثات دقيقة كل دقيقة</string>
+    <string name="widget_disable_battery_optimization">البطارية: السماح بالاستخدام غير المقيّد حتى لا تتأخر الأداة</string>
 </resources>
